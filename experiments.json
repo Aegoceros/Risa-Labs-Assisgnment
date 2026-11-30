@@ -1,0 +1,14 @@
+[
+  {
+    "experiment": "Warm partner/alumni introductions",
+    "recorded_at": "2026-11-30",
+    "sample_size": 20,
+    "minimum_sample_required": 20,
+    "observed_primary_kpi_pct": 35.0,
+    "scale_threshold_pct": 30,
+    "change_threshold_pct": 15,
+    "actual_spend_inr": 10000,
+    "threshold_recommendation": "Scale",
+    "notes": "TEST ENTRY \u2014 simulated values for checking the app"
+  }
+]
